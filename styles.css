@@ -227,7 +227,8 @@ picture img {
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(0, 0, 0, 0.3);
+    /* remove dark overlay so the source image displays at full clarity */
+    background: none;
     z-index: 1;
 }
 
@@ -241,7 +242,7 @@ picture img {
     height: 100%;
     object-fit: cover;
     object-position: center;
-    opacity: 0.6;
+    opacity: 1; /* show at full opacity to avoid washed-out/blurry appearance */
 }
     
 /* ============================================
