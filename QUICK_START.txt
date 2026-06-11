@@ -1,0 +1,69 @@
+# Quick Start Guide
+
+## ✅ Files Created
+
+1. **index.html** - Main webpage structure
+2. **styles.css** - Complete responsive styling
+3. **images/** - Folder for extracted images
+4. **README.md** - Full documentation
+
+## 🖼️ Next Step: Extract Images
+
+You need to extract 3 images from the PSD file and place them in the `images/` folder:
+
+| Image Name | Used For | Dimensions |
+|-----------|----------|-----------|
+| `banner-hero.jpg` | Hero section background | 1200x400px min |
+| `banner-1.jpg` | First "View Here" card | 600x400px |
+| `banner-2.jpg` | Second "View Here" card | 600x400px |
+
+### Quick Method: Use Photopea.com
+1. Go to https://www.photopea.com/
+2. Open `html_css_layout.psd`
+3. Right-click each image layer → Export As → Select JPG
+4. Save to `images/` folder with the names above
+
+## 🚀 Open in Browser
+
+Once images are saved, simply double-click `index.html` to preview in your browser.
+
+## 📱 Responsive Testing
+
+Press `F12` in browser to open Developer Tools:
+- Click the mobile icon (top-left)
+- Test different screen sizes
+- Verify all sections display correctly
+
+## ✨ Key Features Included
+
+✅ Bootstrap 5 responsive framework
+✅ Mobile-first design approach
+✅ Smooth transitions and hover effects
+✅ Gradient buttons matching green (#b8d800) color
+✅ Full navigation menu with mobile toggle
+✅ Properly styled hero section
+✅ Clean, organized code structure
+✅ SEO-friendly semantic HTML
+✅ Professional typography and spacing
+
+## 🎨 Design Details Matched from PSD
+
+- Color scheme: Lime green (#b8d800) + dark backgrounds
+- Typography: Large hero text with light subtitles
+- Layout: 2-column design (text + image sections)
+- Navigation: Horizontal menu with dark background
+- Footer: Dark background with copyright info
+- Buttons: Full-width gradient buttons on cards
+- Spacing: Consistent padding and margins
+
+## 📞 Support
+
+If you need to make changes:
+1. Edit `index.html` for structure/content
+2. Edit `styles.css` for styling/colors
+3. Replace images in the `images/` folder
+4. Refresh browser (Ctrl+R or Cmd+R) to see changes
+
+---
+
+**Status**: Ready to deploy once images are extracted!
