@@ -1,0 +1,1038 @@
+﻿/* ============================================
+   GENERAL STYLES
+   ============================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Tablet adjustments up to 1024px */
+@media (max-width: 1024px) {
+    .hero-title {
+        font-size: 38px;
+    }
+
+    .hero-subtitle {
+        font-size: 22px;
+    }
+
+    .logo-simple,
+    .logo-design {
+        font-size: 20px;
+    }
+
+    .header-section {
+        padding: 12px 24px;
+    }
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    color: #666;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+picture {
+    display: block;
+    width: 100%;
+}
+
+picture img {
+    width: 100%;
+    height: auto;
+}
+
+/* ============================================
+   HEADER SECTION
+   ============================================ */
+.header-section {
+    background-color: #f5f5f5;
+    padding: 20px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    line-height: 1.1;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-the {
+    font-size: 20px;
+    font-weight: 300;
+    color: #555;
+    display: block;
+}
+
+.logo-brand {
+    display: flex;
+}
+
+.logo-simple {
+    color: #b8d800;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.logo-design {
+    color: #222;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.call-us {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    line-height: 1.2;
+}
+
+.call-us-label {
+    color: #b8d800;
+    font-weight: 600;
+    font-size: 20px;
+    display: block;
+}
+
+.phone {
+    color: #b8d800;
+    font-size: 20px;
+    font-weight: 600;
+    display: block;
+}
+
+/* ============================================
+   NAVIGATION MENU
+   ============================================ */
+.navbar {
+    background-color: #1a1a1a !important;
+    padding: 0;
+}
+
+.navbar-nav {
+    width: 100% !important;
+    display: flex !important;
+    justify-content: space-evenly !important;
+}
+
+.nav-item {
+    border-right: 1px solid #444;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+}
+
+.nav-item:last-child {
+    border-right: none;
+}
+
+.navbar-nav .nav-link {
+    color: #fff !important;
+    padding: 15px 20px !important;
+    font-size: 14px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #b8d800 !important;
+}
+
+.navbar-nav .nav-link.active {
+    color: #fff !important;
+}
+
+/* ============================================
+   HERO SECTION
+   ============================================ */
+.hero-section {
+    background-color: #fff;
+    position: relative;
+    height: 400px;
+}
+
+.hero-green-bar {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 400px;
+    background-color: #b8d800;
+    opacity: 0.75;
+    z-index: 1;
+}
+
+.hero-text-content {
+    background: transparent;
+    color: white;
+    padding: 10px 10px;
+    padding-left: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    position: relative;
+    z-index: 2;
+    height: 100%;
+}
+
+.hero-title {
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.hero-subtitle {
+    font-size: 32px;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+.hero-image-content {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-image-content::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: 1;
+}
+
+.hero-image-content picture {
+    width: 100%;
+    height: 100%;
+}
+
+.hero-image-content img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    opacity: 0.6;
+}
+    
+/* ============================================
+   SIMPLE DESIGN SECTION
+   ============================================ */
+.simple-design-section {
+    padding: 60px 0;
+    background-color: #f9f9f9;
+}
+
+.section-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #b8d800;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.section-subtitle {
+    font-size: 14px;
+    color: #999;
+    margin-bottom: 30px;
+}
+
+.design-content {
+    padding-right: 20px;
+}
+
+.design-text {
+    font-size: 12px;
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* ============================================
+   DESIGN CARD
+   ============================================ */
+.design-card {
+    background-color: white;
+    padding: 0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.design-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.design-card picture {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 0;
+}
+
+.design-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.btn-view-here {
+    width: 100%;
+    background: linear-gradient(135deg, #b8d800 0%, #a0c600 100%);
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    letter-spacing: 1px;
+}
+
+.btn-view-here:hover {
+    background: linear-gradient(135deg, #a0c600 0%, #8fb300 100%);
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+.footer {
+    background-color: #1a1a1a;
+    color: #fff;
+    padding: 25px 0;
+    border-top: 1px solid #333;
+}
+
+.footer-text {
+    font-size: 12px;
+    color: #999;
+    margin: 0;
+}
+
+.footer-links {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    justify-content: flex-end;
+}
+
+.footer-links a {
+    color: #999;
+    text-decoration: none;
+    font-size: 12px;
+    border-right: 1px solid #666;
+    padding-right: 15px;
+}
+
+.footer-links a:last-child {
+    border-right: none;
+    padding-right: 0;
+}
+
+.footer-links a:hover {
+    color: #b8d800;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN - TABLETS
+   ============================================ */
+@media (max-width: 992px) {
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .call-us {
+        align-items: center;
+    }
+
+    .hero-section {
+        height: 350px;
+    }
+
+    .hero-green-bar {
+        width: 300px;
+    }
+
+    .hero-text-content {
+        min-height: 350px;
+        padding: 40px 20px;
+        padding-left: 150px;
+        justify-content: flex-end;
+    }
+
+    .hero-title {
+        font-size: 40px;
+    }
+
+    .hero-subtitle {
+        font-size: 24px;
+    }
+
+    .hero-image-content {
+        height: 350px;
+    }
+
+    .design-content {
+        padding-right: 0;
+        margin-bottom: 30px;
+    }
+
+    .simple-design-section {
+        padding: 40px 0;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 12px 10px !important;
+        font-size: 13px;
+    }
+}
+
+/* ============================================
+   RESPONSIVE DESIGN - MOBILE
+   ============================================ */
+@media (max-width: 768px) {
+    .header-section {
+        padding: 15px 0;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .logo-simple,
+    .logo-design {
+        font-size: 16px;
+    }
+
+    .call-us-label,
+    .phone {
+        font-size: 14px;
+    }
+
+    .navbar {
+        height: auto;
+    }
+
+    .nav-item {
+        padding: 10px 0;
+        border-right: none;
+        border-bottom: 1px solid #444;
+    }
+
+    .nav-item:last-child {
+        border-bottom: none;
+    }
+
+    .navbar-nav {
+        flex-direction: column;
+        justify-content: flex-start !important;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 12px 20px !important;
+        font-size: 13px;
+        justify-content: center;
+    }
+
+    .hero-section {
+        height: 300px;
+    }
+
+    .hero-green-bar {
+        width: 60px;
+    }
+
+    .hero-text-content {
+        min-height: 300px;
+        padding: 20px 15px;
+        padding-left: 80px;
+        justify-content: flex-end;
+    }
+
+    .hero-title {
+        font-size: 28px;
+        line-height: 1.1;
+        margin-bottom: 5px;
+    }
+
+    .hero-subtitle {
+        font-size: 18px;
+        letter-spacing: 1px;
+    }
+
+    .hero-image-content {
+        height: 300px;
+    }
+
+    .section-title {
+        font-size: 22px;
+    }
+
+    .section-subtitle {
+        font-size: 13px;
+    }
+
+    .design-text {
+        font-size: 12px;
+        text-align: left;
+    }
+
+    .simple-design-section {
+        padding: 30px 0;
+    }
+
+    .btn-view-here {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .footer {
+        text-align: center;
+    }
+
+    .footer-links {
+        justify-content: center;
+        margin-top: 15px;
+        gap: 8px;
+    }
+
+    .footer-links a {
+        padding-right: 8px;
+    }
+}
+
+@media (max-width: 576px) {
+    .header-section {
+        padding: 12px 0;
+    }
+
+    .container {
+        padding: 0 15px;
+    }
+
+    .logo {
+        font-size: 16px;
+    }
+
+    .logo-the {
+        font-size: 10px;
+    }
+
+    .logo-simple,
+    .logo-design {
+        font-size: 14px;
+    }
+
+    .call-us-label,
+    .phone {
+        font-size: 12px;
+    }
+
+    .navbar {
+        height: auto;
+    }
+
+    .navbar-nav {
+        width: 100%;
+        flex-direction: column;
+        justify-content: flex-start !important;
+    }
+
+    .nav-item {
+        border-right: none;
+        border-bottom: 1px solid #444;
+        flex: none;
+        width: 100%;
+    }
+
+    .nav-item:last-child {
+        border-bottom: none;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 12px 15px !important;
+        font-size: 12px;
+        justify-content: center;
+    }
+
+    .hero-section {
+        height: 250px;
+    }
+
+    .hero-green-bar {
+        width: 50px;
+    }
+
+    .hero-text-content {
+        min-height: 250px;
+        padding: 15px 10px;
+        padding-left: 65px;
+        justify-content: flex-end;
+    }
+
+    .hero-title {
+        font-size: 22px;
+        margin-bottom: 5px;
+    }
+
+    .hero-subtitle {
+        font-size: 14px;
+        letter-spacing: 0px;
+    }
+
+    .hero-image-content {
+        height: 250px;
+    }
+
+    .section-title {
+        font-size: 18px;
+        margin-bottom: 3px;
+    }
+
+    .section-subtitle {
+        font-size: 11px;
+        margin-bottom: 20px;
+    }
+
+    .design-text {
+        font-size: 11px;
+        margin-bottom: 10px;
+        line-height: 1.6;
+    }
+
+    .simple-design-section {
+        padding: 20px 0;
+    }
+
+    .design-content {
+        padding-right: 0;
+    }
+
+    .btn-view-here {
+        padding: 10px;
+        font-size: 12px;
+        letter-spacing: 0px;
+    }
+
+    .footer {
+        padding: 20px 0;
+    }
+
+    .footer-text {
+        font-size: 10px;
+        margin-bottom: 10px;
+    }
+
+    .footer-links {
+        gap: 5px;
+        padding: 0 15px;
+    }
+
+    .footer-links a {
+        padding-right: 5px;
+        font-size: 10px;
+        border-right: 1px solid #555;
+    }
+
+    .footer-links a:last-child {
+        border-right: none;
+    }
+}
+
+/* ============================================
+   RESPONSIVE DESIGN - EXTRA SMALL DEVICES
+   ============================================ */
+@media (max-width: 360px) {
+    .logo {
+        font-size: 14px;
+    }
+
+    .logo-simple,
+    .logo-design {
+        font-size: 12px;
+    }
+
+    .call-us-label,
+    .phone {
+        font-size: 11px;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 10px 10px !important;
+        font-size: 11px;
+    }
+
+    .hero-title {
+        font-size: 18px;
+    }
+
+    .hero-subtitle {
+        font-size: 12px;
+    }
+
+    .section-title {
+        font-size: 16px;
+    }
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+
+/* Additional mobile/tablet overrides per requirements (max-width: 768px) */
+@media (max-width: 768px) {
+    /* Move navbar to top visually */
+    body {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .navbar {
+        order: -1;
+        background: #222 !important;
+        height: auto; /* allow expanded collapse to increase navbar height */
+        width: 100%;
+        padding: 0;
+        z-index: 999;
+    }
+
+    .navbar .container {
+        padding: 0 16px;
+        max-width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 12px;
+    }
+
+    /* Ensure toggler (hamburger) is visible on the left */
+    .navbar-toggler {
+        display: block;
+        border: none;
+        margin-right: 0;
+        margin-left: 0;
+    }
+
+    /* Custom hamburger button on mobile */
+    #custom-toggler {
+        background: transparent;
+        border: none;
+        padding: 8px;
+        cursor: pointer;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        margin-left: auto; /* move to right */
+        align-items: center;
+        justify-content: center;
+    }
+
+    #custom-toggler .bar {
+        width: 22px;
+        height: 2px;
+        background: #fff;
+        display: block;
+        transition: transform 0.25s ease, opacity 0.2s ease;
+    }
+
+    /* X icon when open */
+    #custom-toggler.open .bar:nth-child(1) {
+        transform: translateY(6px) rotate(45deg);
+    }
+
+    #custom-toggler.open .bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    #custom-toggler.open .bar:nth-child(3) {
+        transform: translateY(-6px) rotate(-45deg);
+    }
+
+    /* Custom collapse slide-down using max-height transition */
+    .navbar-collapse {
+        display: block;
+        overflow: hidden;
+        max-height: 0;
+        transition: max-height 0.3s ease;
+        width: 100%;
+        background: transparent; /* keep navbar bg instead of dark card */
+        position: relative;
+    }
+
+    /* When the collapse has an open/show class, reveal links by increasing max-height
+       (use max-height for smooth transition; do not use display: none) */
+    .navbar-collapse.open,
+    .navbar-collapse.show {
+        max-height: 500px; /* large enough to reveal links */
+    }
+
+    /* Stronger rules targeting the specific collapse id to override Bootstrap defaults if needed */
+    #navbarNav.open,
+    #navbarNav.show {
+        max-height: 500px !important;
+        overflow: visible !important;
+        display: block !important;
+    }
+
+    /* Nav links dropdown vertically full width */
+    .navbar-nav {
+        flex-direction: column !important;
+        width: 100% !important;
+        justify-content: flex-start !important;
+        align-items: stretch !important;
+    }
+
+    .navbar-nav .nav-item {
+        border-right: none;
+        border-bottom: 1px solid rgba(255,255,255,0.06);
+        width: 100%;
+        flex: none;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 14px 20px !important;
+        text-align: left;
+        width: 100%;
+        border: none !important;
+        color: #fff !important;
+        display: block;
+        background: transparent !important;
+        font-size: 14px !important;
+    }
+
+    .navbar-nav .nav-link:hover {
+        color: #b8d800 !important;
+    }
+
+    .navbar-nav .nav-link.active {
+        color: #b8d800 !important;
+        border-left: 3px solid #b8d800;
+        padding-left: 17px !important; /* account for left border */
+    }
+
+    .navbar-nav .nav-link:focus {
+        outline: none;
+    }
+
+    .navbar-nav .nav-item:hover .nav-link {
+        color: #b8d800 !important;
+        border-left: 3px solid #b8d800;
+    }
+
+    /* Stack the logo and call-us vertically and center */
+    .header-section {
+        padding: 12px 16px;
+        order: 0;
+        width: 100%;
+    }
+
+    .header-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 8px;
+    }
+
+    .call-us {
+        align-items: center;
+        text-align: center;
+    }
+
+    /* Logo/brand adjustments for mobile */
+    .logo-the {
+        font-size: 10px !important;
+        display: block;
+    }
+
+    .logo-simple,
+    .logo-design {
+        font-size: 16px !important;
+        display: inline-block;
+    }
+
+    .logo {
+        align-items: center;
+        text-align: center;
+    }
+
+    .logo-brand {
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+    }
+
+    /* Call Us sizing on mobile */
+    .call-us-label {
+        font-size: 10px !important;
+    }
+
+    .phone {
+        font-size: 16px !important;
+    }
+
+    /* HERO adjustments */
+    .hero-section {
+        height: auto !important;
+        min-height: 220px;
+        padding: 16px 20px;
+    }
+
+    .hero-text-content {
+        padding: 16px 20px !important;
+        padding-left: 60px !important;
+        align-items: flex-start;
+    }
+
+    .hero-title {
+        font-size: 26px !important;
+    }
+
+    .hero-subtitle {
+        font-size: 16px !important;
+    }
+
+    .hero-green-bar {
+        width: 45px !important;
+        height: 100%;
+    }
+
+    /* Body content spacing and type scaling */
+    .container,
+    .container-fluid {
+        padding-left: 16px;
+        padding-right: 16px;
+        max-width: 100%;
+    }
+
+    section,
+    .simple-design-section,
+    .footer {
+        padding: 16px;
+    }
+
+    body,
+    p,
+    .design-text {
+        font-size: 14px !important;
+    }
+
+    h2,
+    .section-title {
+        font-size: 22px !important;
+    }
+
+    h3 {
+        font-size: 18px !important;
+    }
+
+    /* Stack columns vertically */
+    .row {
+        flex-direction: column;
+    }
+
+    .col-lg-6,
+    .col-12,
+    .col-md-6 {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    /* Images full width */
+    img,
+    picture,
+    .hero-image-content img,
+    .design-card img {
+        max-width: 100%;
+        width: 100%;
+        height: auto;
+        object-position: center;
+    }
+
+    /* Prevent horizontal overflow */
+    html, body {
+        overflow-x: hidden;
+    }
+}
+/* Final tablet overrides to ensure correct sizing up to 1024px */
+@media (max-width: 1024px) {
+    .hero-title {
+        font-size: 38px !important;
+    }
+
+    .hero-subtitle {
+        font-size: 22px !important;
+    }
+
+    .logo-simple,
+    .logo-design {
+        font-size: 20px !important;
+    }
+
+    .header-section {
+        padding: 12px 24px !important;
+    }
+}
+.text-center {
+    text-align: center;
+}
+
+.text-end {
+    text-align: right;
+}
+
+.mt-5 {
+    margin-top: 3rem;
+}
+
+.mb-3 {
+    margin-bottom: 1rem;
+}
+
+/* Ensure on desktop the nav is always visible and not limited by max-height */
+@media (min-width: 769px) {
+    .navbar-collapse {
+        max-height: none !important;
+        overflow: visible !important;
+        display: flex !important;
+        align-items: center;
+    }
+
+    .navbar-nav {
+        flex-direction: row !important;
+        width: auto !important;
+        justify-content: space-evenly !important;
+    }
+}

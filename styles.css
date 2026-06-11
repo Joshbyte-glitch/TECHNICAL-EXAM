@@ -7,10 +7,31 @@
     box-sizing: border-box;
 }
 
+/* Tablet adjustments up to 1024px */
+@media (max-width: 1024px) {
+    .hero-title {
+        font-size: 38px;
+    }
+
+    .hero-subtitle {
+        font-size: 22px;
+    }
+
+    .logo-simple,
+    .logo-design {
+        font-size: 20px;
+    }
+
+    .header-section {
+        padding: 12px 24px;
+    }
+}
+
 body {
     font-family: 'Arial', sans-serif;
     color: #666;
     line-height: 1.6;
+    overflow-x: hidden;
 }
 
 img {
@@ -87,7 +108,7 @@ picture img {
 .call-us-label {
     color: #b8d800;
     font-weight: 600;
-    font-size: 20   px;
+    font-size: 20px;
     display: block;
 }
 
@@ -240,9 +261,17 @@ picture img {
 }
 
 .section-subtitle {
-    font-size: 14px;
-    color: #999;
+    font-size: 20px;
+    color: black    ;
     margin-bottom: 30px;
+    
+}
+.section-divider {
+    height: 1px;
+    width: 50%;
+    max-width: 800px;
+    background-color: black;
+
 }
 
 .design-content {
@@ -265,6 +294,7 @@ picture img {
     padding: 0;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     overflow: hidden;
+    margin-bottom: 24px; 
 }
 
 .design-card:hover {
@@ -284,6 +314,24 @@ picture img {
     height: auto;
     display: block;
     object-fit: contain;
+}
+
+@media (min-width: 992px) {
+    .simple-design-section .col-lg-6:last-child {
+        margin-top: -150px;
+    }
+
+    .simple-design-section .design-card {
+        margin-top: 0;
+        margin-bottom: 28px; 
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .simple-design-section .design-card {
+        margin-top: 0; 
+        margin-bottom: 28px;
+    }
 }
 
 .btn-view-here {
@@ -690,6 +738,230 @@ picture img {
 /* ============================================
    UTILITY CLASSES
    ============================================ */
+
+/* Additional mobile/tablet overrides per requirements (max-width: 768px) */
+@media (max-width: 768px) {
+    /* Move navbar to top visually */
+    body {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .navbar {
+        order: -1;
+        background: #222 !important;
+        height: 44px;
+        width: 100%;
+        padding: 0;
+        z-index: 999;
+    }
+
+    .navbar .container {
+        padding: 0 16px;
+        max-width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 12px;
+    }
+
+    /* Ensure toggler (hamburger) is visible on the left */
+    .navbar-toggler {
+        display: block;
+        border: none;
+        margin-right: 0;
+        margin-left: 0;
+    }
+
+    /* Hide collapsed links until toggled (Bootstrap will add .show) */
+    .navbar-collapse {
+        display: none;
+    }
+
+    .navbar-collapse.show {
+        display: block;
+        width: 100%;
+        background: #222;
+        position: relative;
+    }
+
+    /* Nav links dropdown vertically full width */
+    .navbar-nav {
+        flex-direction: column !important;
+        width: 100% !important;
+        justify-content: flex-start !important;
+        align-items: stretch !important;
+    }
+
+    .navbar-nav .nav-item {
+        border-right: none;
+        border-bottom: 1px solid #ddd;
+        width: 100%;
+        flex: none;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 12px 0 !important;
+        text-align: center;
+        width: 100%;
+        border: none !important;
+        color: #fff !important;
+        display: block;
+    }
+
+    /* Stack the logo and call-us vertically and center */
+    .header-section {
+        padding: 12px 16px;
+        order: 0;
+        width: 100%;
+    }
+
+    .header-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 8px;
+    }
+
+    .call-us {
+        align-items: center;
+        text-align: center;
+    }
+
+    /* Logo/brand adjustments for mobile */
+    .logo-the {
+        font-size: 10px !important;
+        display: block;
+    }
+
+    .logo-simple,
+    .logo-design {
+        font-size: 16px !important;
+        display: inline-block;
+    }
+
+    .logo {
+        align-items: center;
+        text-align: center;
+    }
+
+    .logo-brand {
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+    }
+
+    /* Call Us sizing on mobile */
+    .call-us-label {
+        font-size: 10px !important;
+    }
+
+    .phone {
+        font-size: 16px !important;
+    }
+
+    /* HERO adjustments */
+    .hero-section {
+        height: auto !important;
+        min-height: 220px;
+        padding: 16px 20px;
+    }
+
+    .hero-text-content {
+        padding: 16px 20px !important;
+        padding-left: 60px !important;
+        align-items: flex-start;
+    }
+
+    .hero-title {
+        font-size: 26px !important;
+    }
+
+    .hero-subtitle {
+        font-size: 16px !important;
+    }
+
+    .hero-green-bar {
+        width: 45px !important;
+        height: 100%;
+    }
+
+    /* Body content spacing and type scaling */
+    .container,
+    .container-fluid {
+        padding-left: 16px;
+        padding-right: 16px;
+        max-width: 100%;
+    }
+
+    section,
+    .simple-design-section,
+    .footer {
+        padding: 16px;
+    }
+
+    body,
+    p,
+    .design-text {
+        font-size: 14px !important;
+    }
+
+    h2,
+    .section-title {
+        font-size: 22px !important;
+    }
+
+    h3 {
+        font-size: 18px !important;
+    }
+
+    /* Stack columns vertically */
+    .row {
+        flex-direction: column;
+    }
+
+    .col-lg-6,
+    .col-12,
+    .col-md-6 {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    /* Images full width */
+    img,
+    picture,
+    .hero-image-content img,
+    .design-card img {
+        max-width: 100%;
+        width: 100%;
+        height: auto;
+        object-position: center;
+    }
+
+    /* Prevent horizontal overflow */
+    html, body {
+        overflow-x: hidden;
+    }
+}
+/* Final tablet overrides to ensure correct sizing up to 1024px */
+@media (max-width: 1024px) {
+    .hero-title {
+        font-size: 38px !important;
+    }
+
+    .hero-subtitle {
+        font-size: 22px !important;
+    }
+
+    .logo-simple,
+    .logo-design {
+        font-size: 20px !important;
+    }
+
+    .header-section {
+        padding: 12px 24px !important;
+    }
+}
 .text-center {
     text-align: center;
 }
